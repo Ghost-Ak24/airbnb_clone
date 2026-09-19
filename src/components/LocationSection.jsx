@@ -1,0 +1,4 @@
+import React, { useState } from 'react';
+import { Icon } from './Icon';
+
+export function LocationSection() { const [expanded, setExpanded] = useState(false); return <section className="location-section"><h2>Where you’ll be</h2><p>Candolim, Goa, India</p><div className="detailed-map"><button className="map-search"><Icon name="search" size={16} /></button><div className="map-controls"><button>+</button><button>−</button></div><div className="map-pin">⌂</div></div><small>Exact location will be provided after booking.</small><h3>Neighbourhood highlights</h3><p>Located in the heart of Candolim, Amor de Goa offers a peaceful stay with easy access to beaches, cafés, and popular attractions.</p>{expanded && <p className="map-extra">Candolim’s palm-lined streets, restaurants and beach are a short distance from the apartment.</p>}<button className="link-button" onClick={() => setExpanded(!expanded)}><u>{expanded ? 'Show less' : 'Show more'}</u> ›</button></section>; }
